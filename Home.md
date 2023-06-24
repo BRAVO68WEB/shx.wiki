@@ -4,7 +4,7 @@ Welcome to the SHX Wiki Docs! This is the place to find all the information you 
 
 ### Index
 
-- [Intro](intro.md)
-- [Getting Started](getting-started.md)
-- [Packages](packages.md)
-- [Installation](installation.md)
+- [Intro](intro)
+- [Getting Started](getting-started)
+- [Packages](packages)
+- [Installation](installation)
